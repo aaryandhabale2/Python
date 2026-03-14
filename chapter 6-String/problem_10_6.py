@@ -1,0 +1,4 @@
+name = "Aaryan"
+age = 19
+
+print(f"My name is {name} and I am {age} year old.")
